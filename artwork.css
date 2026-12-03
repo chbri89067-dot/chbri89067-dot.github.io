@@ -27,3 +27,23 @@
   .art-vivaldi-statement{padding-top:40px}
   .art-film figcaption{align-items:start}
 }
+
+/* Aisle Nine: the same film framing on a black screen, with its statement and a list of archival sources. */
+.art-aisle-heading{padding-top:40px;padding-bottom:30px}
+.art-aisle-heading h2{font-size:clamp(2.8rem,5.2vw,4.5rem)}
+.art-aisle-heading h2 em{font-style:normal;color:var(--blue)}
+.art-aisle .art-film-screen{background:#050505}
+.art-aisle-statement{padding-top:52px;padding-bottom:0}
+.art-aisle-statement .eyebrow,.art-aisle-sources .eyebrow{margin-bottom:15px}
+.art-aisle-statement h3,.art-aisle-sources h3{font-size:clamp(1.6rem,2.7vw,2.4rem);font-weight:500;line-height:1.15;letter-spacing:-.045em}
+.art-aisle-sources{padding-bottom:80px}
+.art-source-list{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:14px;font-size:.9375rem;color:var(--muted)}
+.art-source-list li{padding-bottom:14px;border-bottom:1px solid var(--line)}
+.art-source-list span{display:block;font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--blue);margin-bottom:4px}
+.art-source-list a{color:var(--ink);font-weight:600}
+.art-source-list cite{font-style:normal}
+@media(max-width:760px){
+  .art-aisle-heading{padding-top:26px;padding-bottom:24px}
+  .art-aisle-statement{padding-top:40px}
+  .art-aisle-sources{padding-bottom:48px}
+}

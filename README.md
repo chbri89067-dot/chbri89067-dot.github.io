@@ -2,6 +2,12 @@
 
 A static GitHub Pages portfolio focused on data engineering, analytics, and collaborative work. Includes Brian’s supplied Alaska portrait, an About page, and an embedded North Carolina Dollar General visualization. The original `trails-skeleton/` coursework remains unchanged.
 
+## Artwork: Aisle Nine
+
+**Aisle Nine — Morrow Market** is the first entry on `artwork.html#aisle-nine`: a 1 minute 51 second analog-horror animation in the form of a 1980s supermarket commercial. `assets/artwork/aisle-nine-morrow-market.mp4` is a web copy of the final export, re-encoded to stay under GitHub’s 50 MB file warning: 1920 × 1080, 30 fps, two-pass H.264 at about 3 Mb/s with stereo AAC. The poster is the “Aisle 9 is open” end card extracted from the film. Native video controls provide sound, seeking and fullscreen; the video does not autoplay or loop. A written visual description and a content note are provided.
+
+The first-person statement is edited from Brian’s own account: a large age gap with a sister who was in college while Brian was in middle school, the archival, creepypasta and analog-horror videos they watched together during her winter breaks home in Singapore, the fast food and lore reading that went with them, and the unease of waiting at a grocery-store register with fluorescent lights and liminal spaces. The film is made in the sister’s honor. The source list matches the film’s closing credits; titles, channels, upload years and links were checked against the YouTube pages. The animation and this page section were prepared with Claude assistance.
+
 ## Artwork: Vivaldi’s Summer
 
 **A light to keep going** is the featured 40-second music-driven animation on `artwork.html#vivaldi-summer`. The original final MP4 is published unchanged at `assets/artwork/vivaldi-a-light-to-keep-going.mp4`: 1920 × 1080, progressive, 30000/1001 fps (29.97), H.264 with stereo AAC. The poster is a frame extracted from that export. Native video controls provide sound, seeking, replay and fullscreen; the video does not autoplay or loop. A written visual description is available below it.
