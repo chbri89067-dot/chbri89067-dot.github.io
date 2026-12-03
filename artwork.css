@@ -47,3 +47,29 @@
   .art-aisle-statement{padding-top:40px}
   .art-aisle-sources{padding-bottom:48px}
 }
+
+/* Morrow Market: process documentation, original images and font specimens. */
+.morrow-process{padding:76px 0 22px}
+.morrow-process-heading{max-width:700px;margin-bottom:38px}
+.morrow-process-heading .eyebrow{margin-bottom:14px}
+.morrow-process-heading h3{font-size:clamp(2rem,4vw,3.15rem);font-weight:500;line-height:1.12;letter-spacing:-.045em}
+.morrow-process-heading>p:last-child{margin-top:16px;max-width:600px}
+.morrow-process-steps{gap:0}
+.morrow-process-step{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:clamp(24px,5vw,72px);padding:36px 0;border-top:1px solid var(--line);align-items:start}
+.morrow-step-copy h3{font-size:1.45rem;margin:10px 0 14px}
+.morrow-step-copy p{font-size:1rem;line-height:1.7}
+.morrow-visuals{min-width:0;display:grid;gap:20px}
+.morrow-visuals h4{margin:0;font-size:1.05rem;font-weight:600}
+.morrow-figure{margin:0;min-width:0}
+.morrow-figure>a{display:block}
+.morrow-figure img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:5px;background:#f6f4ef}
+.morrow-figure figcaption{font-size:.81rem;color:var(--muted);line-height:1.55;margin-top:9px}
+.morrow-figure figcaption a{display:inline-block;font-weight:600;margin-left:4px}
+.morrow-storyboards{display:grid;gap:18px}
+.morrow-palette{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.morrow-palette div{min-width:0}
+.morrow-palette span{display:block;height:36px;border:1px solid rgba(0,0,0,.14);border-radius:3px;margin-bottom:6px}
+.morrow-palette strong,.morrow-palette small{display:block;font-size:.72rem;line-height:1.35}
+.morrow-palette small{font-size:.68rem;color:var(--muted)}
+.morrow-visual-note{font-size:.85rem;color:var(--muted);line-height:1.6}
+@media(max-width:760px){.morrow-process{padding:48px 0 10px}.morrow-process-step{grid-template-columns:1fr;gap:20px;padding:28px 0}.morrow-process-heading{margin-bottom:26px}.morrow-palette{gap:5px}.morrow-palette strong,.morrow-palette small{font-size:.65rem}}
