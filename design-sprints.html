@@ -29,9 +29,12 @@
 </div>
 
 <main id="main">
-  <nav class="container backbar" aria-label="Back">
-    <a class="back" href="index.html#design-sprints"><svg class="back-icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M13 8H3m4-4L3 8l4 4" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>Back to my work</a>
-  </nav>
+  <div class="page-tools">
+    <nav class="container page-tools-inner" aria-label="Page controls">
+      <a class="back" href="index.html#design-sprints"><svg class="back-icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M13 8H3m4-4L3 8l4 4" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>Back to work</a>
+      <a class="button button--more" href="#sprints">View all sprints<svg class="more-icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M8 3v10m-4-4 4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+    </nav>
+  </div>
   <section class="band hub" aria-labelledby="page-title">
     <div class="container">
       <div class="hub-head">
@@ -44,9 +47,9 @@
     </div>
   </section>
 
-  <section class="designs-section" aria-label="The four designs">
+  <section class="designs-section" id="sprints" aria-label="The four design sprints" tabindex="-1">
     <div class="container">
-      <ol class="designs" aria-label="The four design sprints, in order">
+      <ol class="designs" role="list">
         <li>
           <a class="design" href="sprint-1.html">
             <div class="design-media">
@@ -55,7 +58,7 @@
             <div class="design-body">
               <span class="design-num" aria-hidden="true">01</span>
               <h2><span class="visually-hidden">Sprint 1: </span>Rethinking Carrburritos</h2>
-              <p class="design-desc">Redesigned the website for Carrburritos, a local taqueria, to work on three screens: a watch, a laptop and a large touchscreen.</p>
+              <p class="design-desc">Redesigned a taqueria’s website for a watch, a laptop and a large touchscreen.</p>
               <span class="design-go">View the design</span>
             </div>
           </a>
@@ -68,7 +71,7 @@
             <div class="design-body">
               <span class="design-num" aria-hidden="true">02</span>
               <h2><span class="visually-hidden">Sprint 2: </span>A City of Rats</h2>
-              <p class="design-desc">Took a dataset of 101,914 New York City rat sightings and made visualizations answering the question: where and when do people report rats most?</p>
+              <p class="design-desc">Visualized patterns in 101,914 New York City rat sighting reports.</p>
               <span class="design-go">View the design</span>
             </div>
           </a>
@@ -81,7 +84,7 @@
             <div class="design-body">
               <span class="design-num" aria-hidden="true">03</span>
               <h2><span class="visually-hidden">Sprint 3: </span>An Expedition to Mars</h2>
-              <p class="design-desc">Built a virtual reality journey from Earth to Mars that you can take on a laptop or on a phone in Google Cardboard.</p>
+              <p class="design-desc">Built a VR journey from Earth to Mars for laptops and Google Cardboard.</p>
               <span class="design-go">View the design</span>
             </div>
           </a>
@@ -91,7 +94,7 @@
           <div class="design design--pending">
             <div class="design-body">
               <span class="design-num" aria-hidden="true">04</span>
-              <h2><span class="visually-hidden">Sprint 4: </span>Design Sprint 4</h2>
+              <h2>Design Sprint 4</h2>
               <p class="design-desc">Case study on its way.</p>
             </div>
           </div>
