@@ -11,3 +11,24 @@
 
 /* Authentic project visuals */
 .project-gallery{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:18px}.project-gallery figure{margin:0}.project-gallery .project-shot-wide{grid-column:1/-1}.project-gallery .project-shot-wide img{max-height:360px;object-fit:cover;object-position:top}.project-gallery .project-shot img{height:230px;object-fit:contain}.project-gallery figcaption{min-height:42px}@media(max-width:720px){.project-gallery{grid-template-columns:1fr}.project-gallery .project-shot-wide{grid-column:auto}.project-gallery .project-shot img{height:auto}}
+
+/* HCI design portfolio cards (homepage) */
+.sprint-list{margin:0 0 20px;padding:0;list-style:none;display:grid;gap:16px}
+.sprint-list li{border-top:1px solid var(--line);padding-top:14px}
+.home .sprint-list h4{font-size:1rem;margin:0 0 4px}
+.sprint-list p{font-size:.9375rem;margin-bottom:2px}
+.project details .sprint-list .project-actions a{margin-top:6px}
+
+
+/* Back: a clear way out on every page, at the top and in the footer, with an arrow that says which way it goes */
+.backbar{padding-top:24px}
+.back{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:8px 18px 8px 14px;border:1px solid var(--line);border-radius:30px;background:#fff;color:var(--ink);font-size:.875rem;font-weight:600;text-decoration:none;transition:border-color .2s,color .2s}
+.back-icon{flex:none;transition:transform .2s}
+.back:hover{border-color:var(--blue);color:var(--blue)}
+.back:hover .back-icon{transform:translateX(-4px)}
+.back:active{transform:translateY(1px)}
+.footer{align-items:center}
+.backbar+.about-hero{padding-top:36px}
+.backbar+.art-intro{padding-top:32px}
+@media(max-width:760px){.backbar+.about-hero,.backbar+.art-intro{padding-top:24px}}
+@media(prefers-reduced-motion:reduce){.back:hover .back-icon,.back:active{transform:none}}

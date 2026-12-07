@@ -1,0 +1,152 @@
+/* Hallmark · shape: Index hub (design-sprints.html: the manifesto as the head, the four designs as a numbered two-by-two grid), one case page per sprint (sprint-1.html to sprint-3.html) and Manifesto (manifesto.html: the slogan set large, then straight into the author's writing) · genre: editorial · theme: brand, the homepage's own palette by request: cool grey paper, white cards, dark ink, the site's blue · job: hire · idea: "the manifesto is the process; each design is one card of evidence" · vibe: "a calm data index in the site's own colours" · redesign: full
+ * paper: #f5f7fa · accent: #254fdd · display: Space Grotesk · body: DM Sans · hero: on the hub, head on columns 1 to 7, the lede and action on 8 to 12, the four designs below in order; on the case pages, head and lede on columns 1 to 6 and the final design on 7 to 12 · nav: the site's own bar, wordmark left and plain links right, on the band · footer: one line, the site's own · imagery: the user's own Figma frames, chart captures and VR captures · signature: four numbered designs, each with its picture and one line on the project
+ * axes: grey-paper/grotesk/blue · surface: absolute · posture: settled (hub, manifesto), stage (case pages) · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H5 E4 S4 R4 V4 · weakest: S, the hub is one band of four cards by request; the case pages carry the depth */
+/* Hallmark · waive 44c · .hub-head sits above ol.designs, and each .detail-hero has its byline under the actions · the hub's hero is a head over a two-by-two grid of four designs, not a picture beside the text; on the case pages the picture centres on the whole text column, byline included */
+/* Hallmark · waive 7b · --card: #ffffff in hci-tokens.css, used by a.design, .design-num, .pager a and the button text · the user asked for the homepage colour scheme, and portfolio.css paints its project cards and primary button text pure white */
+/* Hallmark · waive 79 · manifesto.html .reflection-body holds one placeholder line under the slogan · the space below the slogan is for the author’s own writing, which they are adding themselves */
+/* Hallmark · reworded "1 Sprint 1: Rethinking Carrburritos" to "Sprint 1: Rethinking Carrburritos" · the number moved out of the heading onto a chip above it */
+/* Hallmark · reworded "2 Sprint 2: A City of Rats" to "Sprint 2: A City of Rats" · the number moved out of the heading onto a chip above it */
+/* Hallmark · reworded "3 Sprint 3: An Expedition to Mars" to "Sprint 3: An Expedition to Mars" · the number moved out of the heading onto a chip above it */
+/* Hallmark · reworded "4 Sprint 4: Design Sprint 4" to "Sprint 4: Design Sprint 4" · the number moved out of the heading onto a chip above it */
+/* Hallmark · dismissed 77 · the hub is one band of four designs and the manifesto is a slogan over the author's reflection, both by request; each case page is a hero, one process section and a pager */
+/* Hallmark · dismissed F4 · "Read more below" is .button--more, outlined with a transparent fill and an ink border beside the one filled Medium button */
+/* Hallmark · dropped #tenets, manifesto.html#belief-2, manifesto.html#belief-4, manifesto.html#belief-6 · the user replaced the manifesto's six beliefs with their own reflection, so the links into them are gone */
+/* Hallmark · dropped put the answer where the question is., familiar is a feature., if it does not help someone choose, cut it., never let colour do the work alone., say what the data cannot., design for the body holding the device., let critique edit the work. · the six belief headings and the closing heading left the manifesto at the user's request; the reflection replaces them */
+/* Hallmark · dropped 2017, belief-1, belief-2, belief-3, belief-4, belief-5, belief-6, close-title, tenets · the figure and the ids belonged to the six beliefs the user removed */
+/* Hallmark · dropped https://jesse-carr.github.io/vr-ds-2026/ · it sat inside the Sprint 3 full case study, which the user removed because the team’s Medium post carries the write-up */
+/* Hallmark · dropped the brief, who we designed for, how i worked, what the critique changed, what i would test next, the question, cleaning, with reasons, two lenses, my charts, designing for more readers, what i would do next, the idea, planning together, scene 2: from earth to space, selecting with your eyes, what did not work · the headings of the three full case studies, removed at the user’s request because the Medium posts carry them */
+/* Hallmark · answered F19 · the fourth weight is 700 on the bc / data wordmark, kept from the site's own nav */
+
+@import url("./hci-tokens.css");
+@import url("./hci-base.css");
+
+/* Chrome */
+.skip { position: absolute; left: var(--space-md); top: calc(-1 * var(--space-4xl)); z-index: var(--z-modal); background: var(--color-ink); color: var(--color-paper); padding: var(--space-sm) var(--space-md); border-radius: var(--radius-control); }
+.skip:focus-visible { top: var(--space-md); }
+.site-nav-inner { display: flex; align-items: center; justify-content: space-between; gap: var(--space-lg); width: 100%; min-height: var(--nav-height); border-bottom: var(--rule-hair) solid var(--color-rule); }
+.brand { font-family: var(--font-display); font-size: var(--text-xl); font-weight: 700; letter-spacing: -0.06em; text-decoration: none; white-space: nowrap; }
+.brand span { color: var(--color-muted-2); }
+.site-nav nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: var(--space-2xs) var(--space-lg); font-size: var(--text-sm); }
+.site-nav nav a { text-decoration: none; white-space: nowrap; padding-block: var(--space-xs); }
+.site-nav nav a:hover { color: var(--color-accent); text-decoration: underline; }
+.site-nav nav a[aria-current="page"] { color: var(--color-accent); text-decoration: underline; text-underline-offset: 6px; }
+.site-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-md); padding-block: var(--space-xl); border-top: var(--rule-hair) solid var(--color-rule); font-size: var(--text-sm); color: var(--color-muted); }
+
+/* Back: one way out on every page, at the top and in the footer, with an arrow that says which way it goes */
+.backbar { padding-top: var(--space-lg); }
+.back { display: inline-flex; align-items: center; gap: var(--space-xs); min-height: 44px; padding: var(--space-xs) var(--space-md) var(--space-xs) var(--space-sm); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-pill); background: var(--color-card); color: var(--color-ink); font-size: var(--text-sm); font-weight: 600; text-decoration: none; transition: border-color var(--dur-short) var(--ease-out), color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.back-icon { flex: none; transition: transform var(--dur-short) var(--ease-out); }
+.back:hover { border-color: var(--color-accent); color: var(--color-accent); }
+.back:hover .back-icon { transform: translateX(calc(-1 * var(--space-2xs))); }
+.back:active { transform: translateY(1px); }
+.backbar + .hub, .backbar + .manifesto { padding-top: var(--space-xl); }
+
+/* Controls: one primary button, one text link */
+.button { display: inline-flex; align-items: center; min-height: 48px; padding-inline: var(--space-lg); border: var(--rule-hair) solid var(--color-button); border-radius: var(--radius-control); background: var(--color-button); color: var(--color-button-ink); font-weight: 600; text-decoration: none; white-space: nowrap; transition: background-color var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out), transform var(--dur-micro) var(--ease-out); }
+.button:hover { background: var(--color-button-hover); border-color: var(--color-button-hover); }
+.button:active { transform: translateY(1px); }
+/* The second button: outlined, for moving down the page */
+.button--more { gap: var(--space-xs); border-color: var(--color-rule-strong); background: transparent; color: var(--color-ink); }
+.button--more:hover { border-color: var(--color-accent); background: transparent; color: var(--color-accent); }
+.more-icon { flex: none; transition: transform var(--dur-short) var(--ease-out); }
+.button--more:hover .more-icon { transform: translateY(var(--space-3xs)); }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+.text-link { font-weight: 600; text-decoration: underline; text-decoration-thickness: var(--rule-hair); transition: color var(--dur-short) var(--ease-out); }
+.text-link:hover { color: var(--color-accent); text-decoration-thickness: var(--rule-bold); }
+.text-link:active { color: var(--color-ink-2); }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-md) var(--space-xl); }
+.lede { max-width: 40ch; font-size: var(--text-lead); color: var(--color-ink-2); }
+figcaption { margin-top: var(--space-sm); max-width: 52ch; font-size: var(--text-sm); color: var(--color-muted); }
+
+/* The top band of every page */
+.band { background: var(--color-field); --color-rule: var(--color-rule-field); --color-paper-3: var(--color-field-deep); }
+
+/* Hub: the manifesto as the head, the four designs in order below it */
+.hub { padding-block: var(--space-2xl); }
+.designs-section { padding-block: var(--space-2xl) var(--space-3xl); background: var(--color-paper-2); border-top: var(--rule-hair) solid var(--color-rule); }
+.hub-head { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-lg) var(--gap-columns); align-items: end; }
+.hub-head h1 { max-width: 15ch; font-size: var(--text-display-s); font-weight: 500; line-height: 1.04; letter-spacing: var(--tracking-display); }
+.hub-head .lede { margin-bottom: var(--space-lg); }
+.designs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-xl); margin: 0; padding: 0; list-style: none; }
+.designs > li { display: grid; }
+.design { position: relative; display: flex; flex-direction: column; border-radius: var(--radius-card); text-decoration: none; }
+a.design { background: var(--color-card); color: var(--color-ink); border: var(--rule-hair) solid var(--color-rule); box-shadow: var(--shadow-card); transition: transform var(--dur-short) var(--ease-out), box-shadow var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out); }
+a.design:hover { transform: translateY(calc(-1 * var(--space-2xs))); border-color: var(--color-accent); box-shadow: var(--shadow-card), 0 0 0 1px var(--color-accent); }
+a.design:active { transform: translateY(0); }
+.design-media { position: relative; padding: var(--space-lg) var(--space-lg) 0; }
+.design-media img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-control); background: var(--color-paper-2); }
+.design-num { padding: var(--space-2xs) var(--space-sm); border-radius: var(--radius-control); background: var(--color-paper-2); color: var(--color-accent); font-family: var(--font-display); font-size: var(--text-md); font-weight: 600; font-variant-numeric: tabular-nums; }
+.design-body { display: flex; flex: 1; flex-direction: column; align-items: flex-start; gap: var(--space-sm); padding: var(--space-lg) var(--space-lg) var(--space-xl); }
+.design h2 { font-size: clamp(var(--text-xl), 1.6vw + 1.1rem, 2.75rem); font-weight: 500; line-height: 1.15; letter-spacing: var(--tracking-title); }
+.design-desc { max-width: 44ch; font-size: var(--text-lead); color: var(--color-ink-2); }
+.design-go { margin-top: auto; padding-top: var(--space-md); font-size: var(--text-md); font-weight: 600; color: var(--color-accent); text-decoration: underline; text-underline-offset: 0.2em; }
+.design--pending { border: var(--rule-bold) dashed var(--color-muted-2); }
+.design--pending .design-body { justify-content: center; padding: var(--space-2xl) var(--space-lg); }
+.design--pending .design-num { background: var(--color-card); }
+
+/* Case pages */
+.detail-hero { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 6fr); gap: var(--space-2xl); align-items: center; align-content: center; min-height: min(calc(100svh - var(--nav-height) - var(--space-2xl)), 860px); padding-block: var(--space-xl); }
+.detail-hero h1 { font-size: var(--text-display); font-weight: 500; line-height: 1.02; letter-spacing: var(--tracking-display); }
+.detail-hero .lede { max-width: 46ch; margin-block: var(--space-lg) var(--space-xl); }
+.detail-hero .actions { gap: var(--space-sm) var(--space-md); }
+.detail-hero .actions .button { padding-inline: var(--space-md); }
+.byline { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: var(--space-xs) var(--space-md); margin-top: var(--space-xl); padding-top: var(--space-md); max-width: 52ch; border-top: var(--rule-hair) solid var(--color-rule); font-size: 1.125rem; color: var(--color-ink-2); }
+.byline div { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; }
+.byline dt { font-weight: 600; color: var(--color-ink); }
+.shot img { width: 100%; border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-card); }
+.detail-hero .shot img { box-shadow: var(--space-sm) var(--space-sm) 0 var(--color-paper-3); }
+
+.chapter { padding-block: var(--section-gap-s); }
+.chapter--tint { background: var(--color-paper-2); border-block: var(--rule-hair) solid var(--color-rule); }
+.section-head { margin-bottom: var(--space-2xl); font-size: var(--text-section); font-weight: 500; line-height: 1.04; letter-spacing: -0.04em; max-width: 18ch; }
+.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap-columns); align-items: start; }
+
+/* The critique pair and the notes row */
+.notes { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: var(--space-xl) var(--gap-columns); margin-top: var(--space-2xl); }
+.notes > div { display: grid; gap: var(--space-md); align-content: start; }
+.my-part { max-width: 44ch; color: var(--color-ink-2); }
+.my-part strong { color: var(--color-ink); font-weight: 600; }
+.notes .actions { margin-top: var(--space-xs); gap: var(--space-sm) var(--space-lg); }
+.critique { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-lg) var(--gap-columns); padding-top: var(--space-lg); border-top: var(--rule-bold) solid var(--color-rule-strong); }
+.critique dt { font-size: var(--text-sm); font-weight: 600; color: var(--color-muted); }
+.critique dt.changed { color: var(--color-accent); }
+.critique dd { margin-top: var(--space-xs); font-family: var(--font-display); font-size: var(--text-title); line-height: 1.3; letter-spacing: var(--tracking-title); }
+
+/* Previous and next */
+.pager { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap-columns); padding-block: var(--space-2xl) var(--section-gap-s); }
+.pager a { display: grid; gap: var(--space-2xs); padding: var(--space-lg); border: var(--rule-hair) solid var(--color-rule); border-radius: var(--radius-card); background: var(--color-card); text-decoration: none; transition: border-color var(--dur-short) var(--ease-out), transform var(--dur-short) var(--ease-out); }
+.pager a:hover { border-color: var(--color-accent); transform: translateY(calc(-1 * var(--space-3xs))); }
+.pager a:active { border-color: var(--color-ink); transform: translateY(0); }
+.pager span { font-size: var(--text-sm); color: var(--color-muted); }
+.pager strong { font-family: var(--font-display); font-size: var(--text-title); font-weight: 500; letter-spacing: var(--tracking-title); }
+.pager .next { text-align: right; }
+
+/* Manifesto: the slogan set large on the page itself, then straight into the author's writing */
+.manifesto { display: grid; justify-items: start; gap: var(--space-xl); padding-block: var(--space-2xl) var(--section-gap-s); }
+.manifesto h1 { font-size: var(--text-display-xl); font-weight: 500; line-height: 1.0; letter-spacing: -0.055em; }
+.reflection-body p { max-width: 65ch; font-size: var(--text-lead); line-height: 1.7; color: var(--color-ink-2); }
+.reflection-body p + p { margin-top: var(--space-md); }
+.reflection-body .fill { color: var(--color-muted); }
+
+/* Below 70rem the hero column is too narrow for the byline side by side */
+@media (max-width: 70rem) {
+  .detail-hero { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); min-height: 0; padding-block: var(--space-xl) var(--space-2xl); }
+  .byline { grid-template-columns: minmax(0, 1fr); }
+  .byline div { gap: var(--space-3xs); }
+}
+@media (max-width: 60rem) {
+  .hub-head, .notes { grid-template-columns: minmax(0, 1fr); }
+  .manifesto { padding-block: var(--space-xl) var(--section-gap-s); }
+}
+@media (max-width: 40rem) {
+  .design-media { padding: var(--space-md) var(--space-md) 0; }
+  .design-body { padding: var(--space-md) var(--space-md) var(--space-lg); }
+  .site-nav-inner { flex-direction: column; align-items: flex-start; padding-block: var(--space-md); }
+  .site-nav nav { justify-content: flex-start; gap: var(--space-2xs) var(--space-md); }
+  .designs, .pair, .critique, .pager { grid-template-columns: minmax(0, 1fr); }
+  .pager .next { text-align: left; }
+}
+@media (prefers-reduced-motion: reduce) {
+  a.design:hover, .pager a:hover, .back:hover .back-icon, .button--more:hover .more-icon { transform: none; }
+}

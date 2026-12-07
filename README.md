@@ -63,3 +63,17 @@ The homepage ends after four expandable categories: Sports Analytics, Geospatial
 - assets/trail-distance-duration.svg: plot generated from the original Vancouver trails CSV (distance/time).
 - assets/hoopbase-homepage.png: browser capture rendered from the original HoopBase Flask templates and static files; the database was not required for this homepage view.
 - assets/nc-map-visualization.svg: static D3 choropleth generated from the project’s 100-county GeoJSON and stored county-density values.
+
+
+## HCI design portfolio (final project)
+
+`design-sprints.html`, `sprint-1.html` to `sprint-3.html` and `manifesto.html` are the Human-Computer Interaction final portfolio. The homepage links to them from two cards under Projects (05 Design Sprints, 06 Design Manifesto, filter "Interaction design"), and the cards link to every Medium post.
+
+- **Design sprints hub (`design-sprints.html`):** the manifesto as the head ("Read the manifesto, then view the designs.") and the four sprints below it as large numbered white cards, two by two on a light blue band, in order 1 to 4. Each card has the sprint’s framed picture, name and a one-line description, and opens that sprint’s page.
+- **Sprint pages (`sprint-1.html` to `sprint-3.html`):** the final design, a one-sentence description, the team, the Medium post, the process images, what critique said, what changed and Brian's part. Sprint 1 links to the team post by Rafae Kamran, Sprint 2 to the post by Daniela Martinez, Sprint 3 to the post by Jesse Carr; the Medium post carries the full write-up.
+- **Sprint 4** is a dashed placeholder card on the hub until its write-up and Medium post exist. Copy `sprint-3.html` to `sprint-4.html`, turn the placeholder into a link like the other three cards (a comment in `design-sprints.html` marks it), add the file to `build.mjs` and add the post to the homepage card.
+- **Manifesto (`manifesto.html`):** the slogan "Design for the person, not the screen." set large, then straight into Brian’s own writing, with a link to the sprints at the end. Replace the placeholder paragraph (`<p class="fill">`, marked with a comment) with your own paragraphs, one `<p>` each.
+- **Images** in `assets/hci/`: `sprint1-*` extracted from the Sprint 1 design document PDF (paper prototype, critique sheet, final large-screen Figma frame); `sprint3-*` from the Sprint 3 Medium post PDF (Scene 2 prototype, built scene, Cardboard dwell view); `sprint2-line-chart.jpg` and `sprint2-dashboard.jpg` captured from the live dashboard at https://chbri89067-dot.github.io/Design-Sprint-2-site/; `thumb-sprint*.jpg` are 1200×675 crops of each sprint’s final design for the hub cards (Sprint 2 uses the dashboard’s opening screen).
+- **Styles:** `hci.css` imports `hci-tokens.css` and `hci-base.css`. The colours in `hci-tokens.css` are the homepage’s own from `portfolio.css` (cool grey paper `#f5f7fa`, white cards, dark ink `#101b2a`, line colour `#d7dee7` and the site blue `#254fdd`), so the HCI pages match the rest of the site. The header comment in `hci.css` is the Hallmark design stamp and lint record. `portfolio.css` only gained the small list styles for the two homepage cards.
+
+These pages were designed and written with Claude assistance, using the Hallmark design skill, from Brian's sprint documents and published posts.

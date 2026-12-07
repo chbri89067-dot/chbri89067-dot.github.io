@@ -1,0 +1,36 @@
+/* Tokens for the HCI design pages (design-sprints.html, sprint-1.html to sprint-3.html, manifesto.html).
+   The palette is the homepage's own (portfolio.css :root): cool grey paper, white cards, the dark ink, its line colour and its blue as the one colour. */
+:root {
+  --space-3xs: 2px; --space-2xs: 4px; --space-xs: 8px; --space-sm: 12px; --space-md: 16px; --space-lg: 24px; --space-xl: 40px; --space-2xl: 64px; --space-3xl: 96px; --space-4xl: 144px;
+  --text-xs: 0.8125rem; --text-sm: 0.875rem; --text-md: 1rem; --text-lg: 1.25rem; --text-xl: 1.5625rem; --text-2xl: 1.953rem; --text-3xl: 2.441rem;
+  --text-display-s: clamp(2.25rem, 3.2vw + 0.75rem, 3.75rem); --text-display: clamp(2.75rem, 4.4vw + 1rem, 5rem); --text-display-xl: clamp(3rem, 7vw + 0.5rem, 8rem);
+  --text-section: clamp(2rem, 2.5vw + 1rem, 3.5rem); --text-title: clamp(1.25rem, 0.75vw + 0.875rem, 1.625rem); --text-lead: clamp(1.125rem, 0.35vw + 1rem, 1.375rem);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1); --ease-in: cubic-bezier(0.7, 0, 0.84, 0); --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-micro: 120ms; --dur-short: 220ms; --dur-long: 420ms;
+  --color-error: oklch(52% 0.19 27); --color-success: oklch(50% 0.12 150);
+  --container: 1308px; --gutter: 64px; --gap-columns: 32px; --section-gap-s: 120px; --section-gap: 144px; --section-gap-l: 176px;
+  --z-base: 1; --z-raised: 10; --z-dropdown: 100; --z-sticky: 200; --z-sticky-nav: 300; --z-modal: 400; --z-toast: 500; --z-tooltip: 600;
+
+  /* The homepage palette: --paper, --ink, --muted, --line and --blue in portfolio.css */
+  --paper: #f5f7fa; --paper-2: #eaf0f8; --paper-3: #e2e8f0; --card: #ffffff;
+  --paper-ink: #101b2a; --paper-ink-2: #2f3e54; --paper-muted: #536173; --paper-muted-2: #8a98ac;
+  --paper-rule: #d7dee7; --paper-accent: #254fdd;
+
+  /* The palette in use: grey paper, white cards, dark ink, the site's blue as the one colour */
+  --color-paper: var(--paper); --color-paper-2: var(--paper-2); --color-paper-3: var(--paper-3); --color-card: var(--card);
+  --color-ink: var(--paper-ink); --color-ink-2: var(--paper-ink-2); --color-muted: var(--paper-muted); --color-muted-2: var(--paper-muted-2);
+  --color-rule: var(--paper-rule); --color-rule-strong: var(--paper-ink);
+  --color-accent: var(--paper-accent); --color-accent-ink: var(--card); --color-accent-deep: #173da8; --color-focus: #3863ed;
+  --color-button: var(--paper-ink); --color-button-ink: var(--card); --color-button-hover: var(--paper-accent);
+
+  /* The top band of every page sits on the same paper as the homepage */
+  --color-field: var(--paper); --color-field-deep: var(--paper-3); --color-rule-field: var(--paper-rule);
+
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-outlier: var(--font-body);
+
+  --radius-card: 7px; --radius-control: 5px; --radius-pill: 999px; --rule-hair: 1px; --rule-bold: 2px; --shadow-card: 0 6px 20px rgb(16 27 42 / 0.05);
+  --tracking-display: -0.045em; --tracking-title: -0.025em;
+  --nav-height: 88px;
+}
