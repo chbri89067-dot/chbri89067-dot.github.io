@@ -10,6 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap">
   <link rel="stylesheet" href="hci.css">
+  <link rel="stylesheet" href="sprint-post.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -33,38 +34,156 @@
   <nav class="container backbar" aria-label="Back">
     <a class="back" href="design-sprints.html"><svg class="back-icon" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true" focusable="false"><path d="M13 8H3m4-4L3 8l4 4" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>Back to the design sprints</a>
   </nav>
-
-  <section class="container detail-hero" aria-labelledby="page-title">
-    <div>
-      <h1 id="page-title">Two Scoops, Two Identities</h1>
-      <p class="lede">Carolina Cones and Ben &amp; Jerry’s</p>
-      <div class="actions">
-        <a class="button" href="https://medium.com/@abkamran_80399/two-scoops-two-identities-redesigning-the-digital-ice-cream-parlor-experience-e3acdda36d9b">Read on Medium</a>
-      </div>
-      <dl class="byline">
-        <div><dt>Sprint 4</dt><dd>Team project by Rafae, Brian, and Liam.</dd></div>
-      </dl>
-    </div>
-    <figure class="shot">
-      <a href="assets/manifesto/carolina-cones-concepts.png?v=583b93f8">
-        <img src="assets/manifesto/carolina-cones-concepts.png?v=583b93f8" width="1920" height="882" fetchpriority="high" alt="View full-size Carolina Cones homepage concepts">
-      </a>
-      <figcaption>Carolina Cones homepage concepts</figcaption>
-    </figure>
-  </section>
   </div>
-
-  <section class="chapter chapter--tint" aria-labelledby="designs-heading">
-    <div class="container">
-      <h2 id="designs-heading" class="section-head">Ben &amp; Jerry’s concepts</h2>
-      <figure class="shot">
-        <a href="assets/manifesto/ben-and-jerrys-concepts.png?v=b2a8e484">
-          <img src="assets/manifesto/ben-and-jerrys-concepts.png?v=b2a8e484" width="1911" height="385" loading="lazy" alt="View three full-size Ben &amp; Jerry’s homepage concepts">
-        </a>
-      </figure>
+  <article class="sprint-post" aria-labelledby="page-title">
+    <header class="post-header">
+      <h1 id="page-title">Two Scoops, Two Identities: Redesigning the Digital Ice Cream Parlor Experience</h1>
+      <p>Abkamran</p>
+      <a class="button" href="https://medium.com/@abkamran_80399/two-scoops-two-identities-redesigning-the-digital-ice-cream-parlor-experience-e3acdda36d9b">Read on Medium</a>
+    </header>
+    <div class="post-body" id="process">
+<figure><div class="post-images"><img src="assets/sprints/4/figure-fc622bf1e8.webp" width="720" height="311" alt="" loading="lazy" decoding="async"></div><figcaption>Explore our two icecream websites! (Left: Ben &amp; Jerry’s, Right: Carolina Cones)</figcaption></figure>
+<h2>Introduction</h2>
+<p>What makes someone choose one ice cream parlor over another? While the products themselves may be similar, the experiences surrounding them can be remarkably different. For our fourth design sprint, we explored how website design could communicate these differences by redesigning the websites of two competing local ice cream parlors: Carolina Cones and Ben &amp; Jerry’s in Davidson. Our objective was to develop two distinct visual identities while maintaining usability, accessibility, and intuitive navigation across both websites. Through background research, persona development, iterative sketching, user feedback, and high-fidelity prototyping, we developed six interactive webpages that reflect the individual characteristics of each business while addressing the practical needs of their customers.</p>
+<h2>Understanding Our Design Space</h2>
+<p>Before beginning our designs, we wanted to understand what each business offered beyond its ice cream. Although both establishments compete within the same market, they appeal to customers through different experiences, histories, products, and relationships with their surrounding communities.</p>
+<p><strong>Carolina Cones:</strong> Established in 1983, Carolina Cones is a family-owned ice cream parlor in Cornelius, North Carolina. Its nostalgic 1950s aesthetic, model trains, playground, miniature merry-go-round, and other attractions distinguish it from a conventional ice cream shop. However, its existing website did not fully communicate the richness of itsexperience. We saw an opportunity to translate the physical environment of Carolina Cones into a digital experience while making its extensive menu and visiting information more accessible.</p>
+<p><strong>Ben &amp; Jerry’s:</strong> Located on Main Street since 1993, Davidson’s Ben &amp; Jerry’s combines the recognizable identity of an international ice cream brand with the characteristics of a local community gathering place. The Davidson location also participates in community fundraising initiatives and offers services such as catering, custom ice cream cakes, and birthday parties. These characteristics presented an opportunity to design a website that communicated both the broader company’s playful identity and its specific relationship with Davidson.</p>
+<p>Rather than creating a single website structure and simply changing its colors, we wanted the identity of each business to influence its information hierarchy, typography, imagery, menu organization, and overall user experience.</p>
+<h2>Designing for People: Personas and Scenarios</h2>
+<p>To ensure that our designs were grounded in the needs of potential customers, we developed a persona and accompanying scenario for each ice cream parlor.</p>
+<p>These personas helped us move beyond our own preferences as college students and consider the different motivations, constraints, and expectations that customers might bring to each website.</p>
+<p><strong>Carolina Cones (Jack):</strong> Jack is a 40-year-old father who has lived in Davidson for 20 years. He works in wealth management, while his wife, Catherine, works as a teacher. Together, they have three sons aged six, eight, and ten. Between demanding work schedules and their children’s extracurricular activities, Jack and Catherine have limited opportunities to spend time together as a family. Although affordability is not their primary concern, they value convenience, quality, and experiences that allow the entire family to enjoy themselves. They prefer websites that provide information quickly and do not require them to navigate through multiple pages to answer straightforward questions.</p>
+<p>Scenario: On a particularly hectic Saturday, all three of their children’s sports games are scheduled at the same time. After coordinating transportation with another family, Jack and Catherine decide to meet everyone at Carolina Cones. The children can enjoy ice cream and play together while the parents relax after a busy morning. On their way to the shop, Catherine opens the Carolina Cones website to explore the available flavors and help the children decide what they want.</p>
+<p><strong>Ben &amp; Jerry’s (Sarah):</strong> Sarah is a 40-year-old fifth-grade teacher who has lived in Cornelius for nine years. Between teaching full-time and raising two children, much of her life revolves around coordinating other people’s schedules. She enjoys organizing activities for her students and values opportunities to make these experiences inclusive and accessible. She also prefers supporting businesses that contribute to the Davidson community. Having previously attended a Ben &amp; Jerry’s fundraising night, Sarah recognizes the business as a potential partner for community-oriented activities.</p>
+<p>Scenario: With National Ice Cream Day approaching, Sarah wants to organize an ice cream celebration for her classroom of 20 students. Three students are lactose intolerant, and the remaining students have a variety of flavor preferences. Since arranging a field trip is not practical, Sarah needs to find a business that can bring ice cream to the school. She visits the Ben &amp; Jerry’s website to investigate flavor availability, non-dairy options, and catering services.</p>
+<h2>Exploring the Design Space: Sketching</h2>
+<p>With our personas established, we began exploring different approaches to presenting the content of each website. We focused on three core webpages for each business:</p>
+<ul><li>Homepage</li><li> Menu and flavors page</li><li> About Us page</li></ul>
+<p>For each webpage, we developed three alternative sketches, resulting in 18 sketches across the two businesses.</p>
+<h2>Homepage (Ben &amp; Jerry’s)</h2>
+<figure><div class="post-images"><img src="assets/sprints/4/figure-2d57fe4f2e.webp" width="720" height="536" alt="" loading="lazy" decoding="async"></div><figcaption>Homepage #1 — Ben &amp; Jerry’s</figcaption></figure>
+<p>Our first design emphasized Ben &amp; Jerry’s recognizable colors, playful illustrations, and distinctive typography. We wanted users to immediately recognize the brand and associate it with an enjoyable, informal experience.</p>
+<figure><div class="post-images"><img src="assets/sprints/4/figure-1dfe4ccd9f.webp" width="720" height="539" alt="" loading="lazy" decoding="async"></div><figcaption>Homepage #2- Ben &amp; Jerry’s</figcaption></figure>
+<p>Our second design placed greater emphasis on activism and community involvement. This approach explored whether the company’s values could become a central part of its homepage rather than being confined to an About Us page.</p>
+<figure><div class="post-images"><img src="assets/sprints/4/figure-1b04a1b449.webp" width="720" height="531" alt="" loading="lazy" decoding="async"></div><figcaption>Homepage #3 — Ben &amp; Jerry’s</figcaption></figure>
+<p>Our third design emphasized the Davidson location, its relationship with Main Street, and its appeal to college students and local residents.</p>
+<h2>Homepage (Carolina Cones)</h2>
+<figure><div class="post-images"><img src="assets/sprints/4/figure-c1a52d58b1.webp" width="720" height="536" alt="" loading="lazy" decoding="async"></div><figcaption>Homepage #1— Carolina Cones</figcaption></figure>
+<p>For Carolina Cones, our first design drew inspiration from traditional 1950s diners, using retro typography and decorative elements to establish a nostalgic atmosphere.</p>
+<figure><div class="post-images"><img src="assets/sprints/4/figure-30885bc166.webp" width="720" height="541" alt="" loading="lazy" decoding="async"></div><figcaption>Homepage #2 — Carolina Cones</figcaption></figure>
+<p>Our second design adopted a more traditional approach centered on the history of the family-owned business.</p>
+<figure><div class="post-images"><img src="assets/sprints/4/figure-15229b9ef0.webp" width="720" height="518" alt="" loading="lazy" decoding="async"></div><figcaption>Homepage #3 — Carolina Cones</figcaption></figure>
+<p>Our third design explored a more playful representation of the physical environment, emphasizing attractions such as the playground and model trains.</p>
+<h2>Menu (Ben &amp; Jerry’s)</h2>
+<p>Ice cream parlors offer products that can be categorized in several different ways. A customer might arrive knowing that they want chocolate ice cream but not whether they want it in a cone, cup, or milkshake. Another customer might know that they want a milkshake but have no particular flavor in mind.</p>
+<p>This raised an important question: <strong>Should an ice cream menu be organized around flavors or product offerings?</strong></p>
+<figure><div class="post-images"><img src="assets/sprints/4/figure-8f0bef3e4a.webp" width="720" height="529" alt="" loading="lazy" decoding="async"></div><figcaption>Menu #1- Ben &amp; Jerry’s</figcaption></figure>
+<p>Our initial sketches explored three approaches to menu navigation.</p>
+<p>The first emphasized simplicity, using large visual elements and straightforward navigation to guide users toward available flavors. The second prioritized product offerings, allowing users to begin by selecting the type of ice cream product they wanted. The third prioritized flavors, allowing customers to explore the available options before determining how they wanted their ice cream served.</p>
+<figure><div class="post-images"><img src="assets/sprints/4/figure-cc9d56d410.webp" width="720" height="528" alt="" loading="lazy" decoding="async"></div><figcaption>Menu #2- Ben &amp; Jerry’s</figcaption></figure>
+<p>We also experimented with tree-like navigation structures as a way of breaking down a large menu into smaller, more manageable decisions.</p>
+<p>However, we recognized that simplifying the amount of information displayed at any given moment could introduce additional clicks. We wanted to investigate whether this trade-off actually improved the user experience.</p>
+<figure><div class="post-images"><img src="assets/sprints/4/figure-8543388444.webp" width="720" height="542" alt="" loading="lazy" decoding="async"></div><figcaption>Menu #3- Ben &amp; Jerry’s</figcaption></figure>
+<h2>Menu (Carolina Cones)</h2>
+<figure><div class="post-images"><img src="assets/sprints/4/figure-e752787cbd.webp" width="720" height="527" alt="" loading="lazy" decoding="async"></div><figcaption>Menu #1 — Carolina Cones</figcaption></figure>
+<p>For Carolina Cones, we explored a similar set of organizational approaches while drawing inspiration from traditional ice cream parlor menu boards.</p>
+<p>Our first design prioritized a direct menu structure, our second emphasized graphical representations of different offerings, and our third explored presenting both product offerings and flavors together.</p>
+<figure><div class="post-images"><img src="assets/sprints/4/figure-6762edcd71.webp" width="720" height="511" alt="" loading="lazy" decoding="async"></div><figcaption>Menu #2 — Carolina Cones</figcaption></figure>
+<p>Because Carolina Cones offers extensive customization and a wider variety of product types, we wanted to investigate whether a flavor-first approach would be as effective here as it might be for Ben &amp; Jerry’s.</p>
+<p>Throughout both sets of sketches, we emphasized larger fonts, clear categories, recognizable imagery, and simplified navigation.</p>
+<figure><div class="post-images"><img src="assets/sprints/4/figure-a5789f3f1a.webp" width="720" height="548" alt="" loading="lazy" decoding="async"></div><figcaption>Menu #3 — Carolina Cones</figcaption></figure>
+<h2>About Us (Ben &amp; Jerry’s)</h2>
+<figure><div class="post-images"><img src="assets/sprints/4/figure-99de48a52b.webp" width="720" height="541" alt="" loading="lazy" decoding="async"></div><figcaption>About Us #1 — Ben &amp; Jerry’s\</figcaption></figure>
+<p>The existing Ben &amp; Jerry’s website contained an extensive historical timeline. While this information was valuable, we wanted to explore ways of making it more approachable while highlighting the company’s activism and local community involvement.</p>
+<figure><div class="post-images"><img src="assets/sprints/4/figure-6018e217cf.webp" width="720" height="518" alt="" loading="lazy" decoding="async"></div><figcaption>About Us #2 — Ben &amp; Jerry’s</figcaption></figure>
+<p>Our sketches experimented with condensed historical timelines, sections dedicated to the company’s values, and connections between its products and social initiatives.</p>
+<p>We also wanted to distinguish the story of the broader Ben &amp; Jerry’s company from the story of its Davidson location.</p>
+<figure><div class="post-images"><img src="assets/sprints/4/figure-9f0b6452ca.webp" width="720" height="529" alt="" loading="lazy" decoding="async"></div><figcaption>About Us #3 — Ben &amp; Jerry’s</figcaption></figure>
+<h2>About Us (Carolina Cones)</h2>
+<figure><div class="post-images"><img src="assets/sprints/4/figure-506d40fb8b.webp" width="720" height="496" alt="" loading="lazy" decoding="async"></div><figcaption>About Us #1 — Carolina Cones</figcaption></figure>
+<p>Since Carolina Cones’ existing About Us page was under construction, we had greater flexibility in determining how its story could be presented.</p>
+<figure><div class="post-images"><img src="assets/sprints/4/figure-5f039c24f9.webp" width="720" height="478" alt="" loading="lazy" decoding="async"></div><figcaption>About Us #2— Carolina Cones</figcaption></figure>
+<p>Our designs explored the history of the business, its family-owned identity, and the attractions that make visiting the shop a memorable experience.</p>
+<p>We ultimately favored an approach that balanced the history of Carolina Cones with the smaller details that make it special, including its model trains, playground, and relationship with the surrounding community.</p>
+<figure><div class="post-images"><img src="assets/sprints/4/figure-8960a02230.webp" width="720" height="509" alt="" loading="lazy" decoding="async"></div><figcaption>About Us #3 — Carolina Cones</figcaption></figure>
+<h2>MoodBoards</h2>
+<figure><div class="post-images"><img src="assets/sprints/4/figure-a07ec87c96.webp" width="720" height="575" alt="" loading="lazy" decoding="async"></div><figcaption>Moodboard — Ben &amp; Jerry’s</figcaption></figure>
+<p>For Ben &amp; Jerry’s, we drew inspiration from the company’s established visual language, including its recognizable blue skies, clouds, playful typography, illustrated characters, and bright colors.</p>
+<p>Our goal was to create an energetic and approachable interface that remained consistent with the brand without overwhelming users with decorative elements.</p>
+<p>We wanted the website to feel playful, but we also wanted it to function as a practical resource for customers.</p>
+<figure><div class="post-images"><img src="assets/sprints/4/figure-f7b9d2a7ec.webp" width="720" height="581" alt="" loading="lazy" decoding="async"></div><figcaption>MoodBoard — Carolina Cones</figcaption></figure>
+<p>For Carolina Cones, we drew inspiration from traditional American diners and mid-century ice cream parlors.</p>
+<p>Our visual direction incorporated:</p>
+<ul><li>Red and cream color combinations.</li><li> Checkerboard patterns.</li><li> Retro display typography.</li><li> Traditional menu-board layouts.</li><li> References to the shop’s family-oriented attractions.</li></ul>
+<p>We wanted the website to evoke nostalgia without making the interface itself feel outdated.</p>
+<h2>Gathering Feedback on Our Sketches</h2>
+<p>Before committing to our high-fidelity prototypes, we gathered feedback from potential users.</p>
+<p>We wanted to understand not only which sketches participants preferred aesthetically, but also how they interpreted the information, what they expected to interact with, and whether the designs supported their intended tasks. Several recurring themes emerged from these conversations:</p>
+<p>Storytelling Should Not Interfere With Navigation — One participant described an early Carolina Cones homepage as feeling more like a video game than a website. Although they appreciated its interactive qualities, they questioned whether a tired parent would want to navigate through an elaborate experience simply to find ice cream flavors. We therefore prioritized straightforward access to the menu and visiting information while reserving more extensive storytelling for the About Us page.</p>
+<p>Ice Cream Needed to Remain the Focus — Participants appreciated the emphasis on community involvement, family traditions, and the atmosphere of both establishments. However, they also reminded us that the primary product being sold was ice cream. This encouraged us to incorporate more prominent product imagery and clearer pathways to the menu.</p>
+<p>Menu Navigation Needed to Be More Direct — Our tree-based menu designs generated mixed responses. Some participants appreciated the ability to narrow down their options through categories, while others found the structure unfamiliar or unnecessarily complicated. This feedback highlighted a tension between reducing visual clutter and increasing interaction cost.</p>
+<p>Rather than implementing all suggestions gathered individually, we looked for recurring concerns and evaluated them against the needs established through our personas.</p>
+<h2>From Sketches to High-Fidelity Prototypes</h2>
+<p>Following our initial feedback sessions, we developed six high-fidelity webpages in Figma.</p>
+<p>Our objective was to maintain a consistent visual identity within each website while allowing the structure of individual pages to reflect their specific purposes.</p>
+<h2>HomePages</h2>
+<figure><div class="post-images"><img src="assets/sprints/4/figure-5e1e4d36ed.webp" width="720" height="454" alt="" loading="lazy" decoding="async"></div><figcaption>Figma Design Carolina Cones Homepage</figcaption></figure>
+<p>For Carolina Cones, we incorporated red checkerboard patterns, retro typography, and nostalgic imagery to reflect Carolina Cones’ traditional ice cream parlor identity. We prioritized practical information and prominent navigation buttons while highlighting the family-friendly experience that distinguishes the business.</p>
+<figure><div class="post-images"><img src="assets/sprints/4/figure-7be146d8ef.webp" width="720" height="447" alt="" loading="lazy" decoding="async"></div><figcaption>Figma Design Ben &amp; Jerry Homepage</figcaption></figure>
+<p>For Ben &amp; Jerry’s, we incorporated recognizable brand elements, including blue skies, clouds, Woody the cow, and playful typography. Contrasting buttons establish clear signifiers for interaction, while the content emphasizes the Davidson location and its relationship with the local community.</p>
+<h2>Menus</h2>
+<figure><div class="post-images"><img src="assets/sprints/4/figure-c65f56291e.webp" width="720" height="452" alt="" loading="lazy" decoding="async"></div><figcaption>Figma Design Ben &amp; Jerry Menu</figcaption></figure>
+<p>For Ben &amp; Jerry, we adopted a flavor-first approach to emphasize Ben &amp; Jerry’s signature flavors. Images and descriptions help users understand unfamiliar flavor names, while product categories and dietary options accommodate different customer needs and approaches to navigation.</p>
+<figure><div class="post-images"><img src="assets/sprints/4/figure-880451e670.webp" width="720" height="452" alt="" loading="lazy" decoding="async"></div><figcaption>Figma Design Carolina Cones Menu</figcaption></figure>
+<p>For Carolina Cones, we adopted a product-first approach inspired by traditional ice cream parlor menu boards. Displaying product images, sizes, and prices upfront reduces unnecessary clicks and allows families to compare their options easily. Consistent buttons and distinct categories establish a clear information hierarchy.</p>
+<h2>About Us</h2>
+<figure><div class="post-images"><img src="assets/sprints/4/figure-68a6901887.webp" width="720" height="313" alt="" loading="lazy" decoding="async"></div><figcaption>Figma Design Carolina Cones About Us</figcaption></figure>
+<p>For Carolina Cones, we balanced the history of Carolina Cones with its unique attractions, including its model trains and playground. By dividing information into distinct sections and incorporating imagery, we wanted to communicate the business’s nostalgic identity without overwhelming users with text.</p>
+<figure><div class="post-images"><img src="assets/sprints/4/figure-8ddf5f61ab.webp" width="720" height="311" alt="" loading="lazy" decoding="async"></div><figcaption>Figma Designs Ben &amp; Jerry About Us</figcaption></figure>
+<p>For Ben &amp; Jerry, we organized the page around the company’s history, social activism, and community involvement. By condensing historical information and separating content into visually distinct sections, we improved readability while communicating the values that differentiate Ben &amp; Jerry’s from its competitors.</p>
+<h2>Designing for Accessibility and Universal Design</h2>
+<p>Accessibility was a consideration throughout our design process rather than a feature introduced at the end.</p>
+<p>Ice cream parlors serve customers across generations, including children, older adults, individuals with dietary restrictions, and people with varying levels of technological familiarity. We wanted our designs to accommodate this diversity through several principles of universal design.</p>
+<p>Perceptible Information — We prioritized larger text, recognizable imagery, clear labels, and visual distinctions between interactive and non-interactive elements. Product images supplement written descriptions, providing users with multiple ways to understand the information being presented. We also considered color contrast when selecting backgrounds, text colors, and buttons.</p>
+<p>Simple and Intuitive Use — We maintained consistent navigation across the webpages and reduced the complexity of our initial tree-based menu structures. Clearly labeled buttons, familiar menu categories, and predictable layouts were intended to reduce the amount of prior technological knowledge required to navigate the websites.</p>
+<p>Flexibility in Use — Our menu designs recognize that customers approach the same task with different intentions. Some users begin with a particular flavor, while others begin with a product type, price range, or dietary requirement. Providing different pathways to relevant information allows customers to approach the menu according to their own needs.</p>
+<p>Low Effort — We aimed to minimize unnecessary clicks, excessive scrolling, and the need to remember information across different pages. Displaying product information and prices together, where applicable, reduces the cognitive effort involved in comparing options. One important lesson was that decorative typography, although effective in communicating brand identity, can undermine accessibility when applied to functional elements such as navigation labels.</p>
+<h2>Evaluation Plan</h2>
+<p>Our evaluation aimed to determine whether our websites balanced visual identity, usability, and accessibility while addressing the needs identified in our personas.</p>
+<p>We conducted task-based usability tests alongside qualitative interviews with five Davidson students and staff members of varying ages and backgrounds. We chose this methodology because it allowed us to observe how users navigated realistic scenarios rather than relying solely on their aesthetic preferences. Participants were encouraged to think aloud, and we alternated the order of the websites to minimize bias.</p>
+<p>Our tasks focused on finding flavors, product offerings, dietary options, and business-specific information. We also asked participants about readability, navigation, interaction signifiers, and their perceptions of each parlor’s identity.</p>
+<p>Link to Evaluation Questions:<a href="https://docs.google.com/document/d/1psKakQ7KL6yNAM6OYd36jxad9zACc7AXMfzuCH7gQhE/edit?usp=sharing"> https://docs.google.com/document/d/1psKakQ7KL6yNAM6OYd36jxad9zACc7AXMfzuCH7gQhE/edit?usp=sharing</a></p>
+<p>Our evaluation framework considered task completion times, click counts, errors, completion rates, assistance required, and instances of confusion. These metrics, alongside qualitative feedback, helped identify opportunities for further iteration.</p>
+<h2>Summary of Evaluation Results</h2>
+<p>Participants appreciated the distinct visual identities of both websites but identified several opportunities to improve navigation, accessibility, and interaction clarity.</p>
+<p><strong>Carolina Cones:</strong> Participants appreciated the traditional menu-board aesthetic, visible pricing, product imagery, and children’s scoop option, particularly when planning family outings. However, they wanted descriptions distinguishing unfamiliar products, such as sundaes and boats, and a more prominent pathway to individual flavors. The “Build a Treat” button also created confusion about whether users were browsing or placing an order, highlighting the importance of clear interaction signifiers.</p>
+<p><strong>Ben &amp; Jerry’s:</strong> Participants appreciated the flavor-first organization, particularly the images, ingredient descriptions, and visible non-dairy options. However, they wanted a search function, clearer distinctions between flavor and product selection, and the ability to browse more flavors simultaneously. Unlike Carolina Cones, comparing product sizes and prices required additional effort.</p>
+<p>Our simulated usability evaluation estimated completion times of 10–20 seconds, 1–3 clicks per task, and a task completion rate of approximately 90%. These figures represent simulated estimates rather than recorded participant measurements.</p>
+<h2>Final Prototypes and Demo</h2>
+<p>Our final prototypes consist of six interactive webpages across two distinct website designs.</p>
+<p>Link: <a href="https://chbri89067-dot.github.io/scoop-shops/">https://chbri89067-dot.github.io/scoop-shops/</a></p>
+<p>Both websites allow users to navigate between the homepage, menu, and About Us pages while maintaining a consistent visual identity throughout.</p>
+<p>The following demonstration highlights the core interactions of our prototypes, the visual identities established for each business, and the design decisions informed by our user feedback:<a href="https://drive.google.com/file/d/1r3F2euJUsao3G2FHS2DCeiRelgA-Cfju/view?usp=sharing"> https://drive.google.com/file/d/1r3F2euJUsao3G2FHS2DCeiRelgA-Cfju/view?usp=sharing</a></p>
+<h2>Reflection and Future Improvements</h2>
+<p>Throughout this design sprint, we encountered a recurring tension between creating visually distinctive websites and creating websites that are straightforward to use.</p>
+<p>Initially, we were particularly interested in developing creative ways of representing the atmosphere of each ice cream parlor. However, our early feedback demonstrated that users do not necessarily visit a website with the intention of experiencing an elaborate representation of the business.</p>
+<p>They often arrive with a specific task in mind.</p>
+<p>This encouraged us to reconsider the role of visual identity. Rather than treating it as an additional layer of decoration, we began to think about how it could support the organization and presentation of information. If we had additional time, we would focus on several areas of improvement:</p>
+<p>Improving Practical and Dietary Information — We would make opening hours, seasonal availability, pricing, and dietary information more consistently discoverable. For users with dietary restrictions, this information is not simply an additional preference. It may determine whether they can visit the business at all.</p>
+<p>Further Accessibility Testing — Although our participants provided useful feedback regarding readability and navigation, our evaluation did not comprehensively represent users with visual impairments or other accessibility needs. We would conduct more extensive accessibility testing, including formal color contrast checks, keyboard navigation, responsive layouts, and evaluations involving users with different accessibility requirements. Our prototypes incorporated principles of universal design, but further testing would be necessary before making claims about full accessibility or WCAG compliance.</p>
+<h2>Conclusion</h2>
+<p>Redesigning the websites of Carolina Cones and Ben &amp; Jerry’s demonstrated that two businesses selling similar products can require fundamentally different design approaches.</p>
+<p>Through our research, personas, sketches, moodboards, and iterative evaluations, we developed two visual identities that communicate the distinct experiences offered by each ice cream parlor while addressing the practical needs of their customers.</p>
+<p>More importantly, this project reinforced that human-centered design involves more than creating an aesthetically pleasing interface. It requires understanding why people interact with a system, recognizing the different circumstances they bring to that interaction, and continually evaluating whether design decisions support their needs.</p>
+<p>Our final prototypes are not without limitations, but they represent a thoughtful balance between business identity, usability, and accessibility.</p>
+<p>Ultimately, we wanted to create websites that not only help customers decide what ice cream they want, but also help them understand what kind of experience they are choosing.</p>
+<h2>AI Usage Statement</h2>
+<p>We used AI solely to evaluate the accessibility of our designs and assess their alignment with the Web Content Accessibility Guidelines (WCAG), particularly regarding color contrast, readability, and the visibility of interactive elements.</p>
+<h2>Sources and References</h2>
+<ol><li><a href="https://issuu.com/lakenormancurrents/docs/lake_norman_currents_may_2017/20"><strong>Lake Norman Currents Magazine May 2017</strong></a></li><li><a href="https://www.thedailymeal.com/best-ice-cream-sundaes-charlotte/"><strong>Best Ice Cream Sundaes In Charlotte — Daily Meal</strong></a></li><li><a href="https://www.benjerry.com/davidson"><strong>Davidson, NC Ice Cream Shop — Ben &amp; Jerry’s</strong></a></li><li><a href="https://patch.com/north-carolina/davidson/davidson-s-ben-jerry-s-claims-manager-year"><strong>Davidson’s Ben &amp; Jerry’s Claims Manager Of The Year</strong></a></li><li><a href="https://www.mashed.com/195769/the-reason-ben-and-jerrys-ice-cream-tastes-so-good/"><strong>The Reason Ben And Jerry’s Ice Cream Tastes So Good — Mashed</strong></a></li><li><a href="https://www.thekitchn.com/the-one-ice-cream-metric-that-matters-to-grocers-hint-its-not-butterfat-231918"><strong>The One Ice Cream Metric That Matters to Grocers (Hint: It’s Not Butterfat) | The Kitchn</strong></a></li><li><a href="https://www.vermontpublic.org/vpr-news/2018-07-25/milk-with-dignity-called-a-success-for-farms-and-workers"><strong>‘Milk with Dignity’ Called A Success For Farms And Workers | Vermont Public</strong></a></li><li><a href="https://www.vermontpublic.org/vpr-news/2015-05-12/farm-worker-advocates-target-ben-jerrys"><strong>https://www.vermontpublic.org/vpr-news/2015-05-12/farm-worker-advocates-target-ben-jerrys</strong></a></li></ol>
     </div>
-  </section>
-
+  </article>
   <nav class="container pager" aria-label="More designs">
     <a href="sprint-3.html"><span>Previous design</span><strong>3. An Expedition to Mars</strong></a>
     <a class="next" href="design-sprints.html"><span>Back to</span><strong>All four designs</strong></a>
@@ -76,3 +195,4 @@
 </footer>
 </body>
 </html>
+
