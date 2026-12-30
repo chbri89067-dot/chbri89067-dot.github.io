@@ -1,6 +1,6 @@
 // Keeps this version of Miss Calico on the phone, so she opens without internet.
 // A newer version is fetched quietly and takes over when nothing is being written, or the next time the app is opened.
-const CACHE = 'miss-calico-82d0994675';
+const CACHE = 'miss-calico-b470169b77';
 const FILES = [
  "./",
  "assets/assets/calico/blush.888cbe40f6a09db692921f427a9e9f4e.png",
@@ -37,7 +37,7 @@ const FILES = [
  "assets/library/@react-navigation/elements/lib/module/assets/close-icon.808e1b1b9b53114ec2838071a7e6daa7@3x.png",
  "assets/library/@react-navigation/elements/lib/module/assets/close-icon.808e1b1b9b53114ec2838071a7e6daa7@4x.png",
  "assets/library/@react-navigation/elements/lib/module/assets/search-icon.286d67d3f74808a60a78d3ebf1a5fb57.png",
- "code/static/js/web/index-663be1570ca565b3839ecd9da90f7613.js",
+ "code/static/js/web/index-1fbe5afd79e3c1e11ad99caa349b6867.js",
  "icon-180.png",
  "icon-192.png",
  "icon-512.png",
