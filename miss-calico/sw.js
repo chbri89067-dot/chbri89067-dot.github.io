@@ -1,6 +1,6 @@
 // Keeps this version of Miss Calico on the phone, so she opens without internet.
-// A newer version is fetched quietly and takes over the next time the app is opened fresh.
-const CACHE = 'miss-calico-bf16e625f0';
+// A newer version is fetched quietly and takes over when nothing is being written, or the next time the app is opened.
+const CACHE = 'miss-calico-82d0994675';
 const FILES = [
  "./",
  "assets/assets/calico/blush.888cbe40f6a09db692921f427a9e9f4e.png",
@@ -37,7 +37,7 @@ const FILES = [
  "assets/library/@react-navigation/elements/lib/module/assets/close-icon.808e1b1b9b53114ec2838071a7e6daa7@3x.png",
  "assets/library/@react-navigation/elements/lib/module/assets/close-icon.808e1b1b9b53114ec2838071a7e6daa7@4x.png",
  "assets/library/@react-navigation/elements/lib/module/assets/search-icon.286d67d3f74808a60a78d3ebf1a5fb57.png",
- "code/static/js/web/index-d48710bd3738b87ad242bb3800755db7.js",
+ "code/static/js/web/index-663be1570ca565b3839ecd9da90f7613.js",
  "icon-180.png",
  "icon-192.png",
  "icon-512.png",
@@ -46,6 +46,9 @@ const FILES = [
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(FILES.map((file) => new Request(file, { cache: 'reload' })))));
+});
+self.addEventListener('message', (event) => {
+  if (event.data === 'take over') self.skipWaiting();
 });
 self.addEventListener('activate', (event) => {
   event.waitUntil(caches.keys().then((names) => Promise.all(names.filter((n) => n.startsWith('miss-calico-') && n !== CACHE).map((n) => caches.delete(n)))));
